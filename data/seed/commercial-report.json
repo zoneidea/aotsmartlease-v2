@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "monthlyTargetThb": 3600000,
+  "monthlyRevenue": [
+    { "period": "2025-08", "amountThb": 2940000 },
+    { "period": "2025-09", "amountThb": 3010000 },
+    { "period": "2025-10", "amountThb": 3080000 },
+    { "period": "2025-11", "amountThb": 3120000 },
+    { "period": "2025-12", "amountThb": 3210000 },
+    { "period": "2026-01", "amountThb": 3320000 },
+    { "period": "2026-02", "amountThb": 3450000 },
+    { "period": "2026-03", "amountThb": 3620000 },
+    { "period": "2026-04", "amountThb": 3710000 },
+    { "period": "2026-05", "amountThb": 3660000 },
+    { "period": "2026-06", "amountThb": 3790000 },
+    { "period": "2026-07", "amountThb": 3840000 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "meta": { "projectName": "DMK Smart Commercial Space Management", "building": "Terminal 2", "floor": "Floor 1", "version": "1.1.0", "published": false, "updatedAt": "" },
+  "canvas": { "width": 6160, "height": 2784 },
+  "background": { "name": "AOT Terminal 2 · Floor 1", "type": "image", "dataUrl": "/plans/terminal-2-floor-1.webp", "width": 6160, "height": 2784, "keepAspect": true, "opacity": 1, "locked": true, "visible": true, "x": 0, "y": 0, "rotation": 0 },
+  "settings": { "snap": false, "grid": true, "gridSize": 8, "scale": 100 },
+  "blocks": []
+}

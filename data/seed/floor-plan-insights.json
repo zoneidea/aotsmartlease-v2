@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "currency": "THB",
+  "photos": {
+    "cafe": {
+      "url": "/demo-shops/airport-cafe.jpg",
+      "alt": "Example photograph of an airport café storefront",
+      "author": "Northwalker",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Coffee_Bean_LAX_Airport.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "retail": {
+      "url": "/demo-shops/airport-retail.jpg",
+      "alt": "Example photograph of airport duty-free storefronts",
+      "author": "ProjectManhattan",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Changi_airport_T1_transit_area_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "photoByZoning": {
+    "F&B": "cafe",
+    "Retail": "retail",
+    "Service": "retail",
+    "Bank": "retail",
+    "Lounge": "retail",
+    "Others": "retail"
+  },
+  "spaces": [
+    {
+      "spaceId": "r04",
+      "photoId": "retail",
+      "revenue": [
+        { "period": "2026-01", "amountThb": 78000 },
+        { "period": "2026-02", "amountThb": 84000 },
+        { "period": "2026-03", "amountThb": 82000 },
+        { "period": "2026-04", "amountThb": 86000 },
+        { "period": "2026-05", "amountThb": 90600 },
+        { "period": "2026-06", "amountThb": 87000 },
+        { "period": "2026-07", "amountThb": 92800 }
+      ],
+      "utility": {
+        "widthM": 8,
+        "lengthM": 10.75,
+        "systems": [
+          { "kind": "power", "name": "Electricity (3-phase)", "reference": "EL-R04", "reading": 4820, "unit": "kWh", "status": "Normal", "route": [[74, 8], [74, 85], [92, 85]] },
+          { "kind": "water", "name": "Water supply & wastewater", "reference": "WT-R04", "reading": 142, "unit": "m³", "status": "Normal", "route": [[12, 8], [12, 50], [56, 50]] },
+          { "kind": "cooling", "name": "Chilled water / HVAC", "reference": "T2-C", "reading": 18.5, "unit": "RT", "status": "Active", "route": [[28, 84], [52, 84], [52, 60]] }
+        ]
+      },
+      "leaseHistory": [
+        { "id": "r04-lease-2020", "contractNumber": "DMK-1042", "tenantName": "Terminal Retail Co.", "startDate": "2020-04-01", "endDate": "2022-12-31", "monthlyRentThb": 70000 },
+        { "id": "r04-lease-2019", "contractNumber": "DMK-0811", "tenantName": "Airport Gift Shop", "startDate": "2019-03-01", "endDate": "2020-03-31", "monthlyRentThb": 62000 }
+      ]
+    },
+    {
+      "spaceId": "k5",
+      "photoId": "cafe",
+      "revenue": [
+        { "period": "2026-01", "amountThb": 24000 },
+        { "period": "2026-02", "amountThb": 26800 },
+        { "period": "2026-03", "amountThb": 25100 },
+        { "period": "2026-04", "amountThb": 28000 },
+        { "period": "2026-05", "amountThb": 30000 },
+        { "period": "2026-06", "amountThb": 28400 },
+        { "period": "2026-07", "amountThb": 31700 }
+      ],
+      "utility": {
+        "widthM": 4,
+        "lengthM": 5,
+        "systems": [
+          { "kind": "power", "name": "Electricity (3-phase)", "reference": "EL-K5", "reading": null, "unit": "kWh", "status": "Available", "route": [[75, 8], [75, 88]] },
+          { "kind": "water", "name": "Water supply & wastewater", "reference": "WT-K5", "reading": null, "unit": "m³", "status": "Available", "route": [[14, 8], [14, 54], [52, 54]] },
+          { "kind": "exhaust", "name": "Kitchen exhaust", "reference": "EX-K5", "reading": null, "unit": null, "status": "Available", "route": [[36, 8], [36, 35], [53, 35], [53, 8]] }
+        ]
+      },
+      "leaseHistory": [
+        { "id": "k5-lease-2024", "contractNumber": "DMK-1198", "tenantName": "Concourse Coffee", "startDate": "2024-01-01", "endDate": "2026-07-31", "monthlyRentThb": 28000 }
+      ]
+    }
+  ]
+}

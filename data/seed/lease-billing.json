@@ -1,0 +1,20 @@
+{
+  "tenant-r04": {
+    "contractNumber": "DMK-2026-001",
+    "deposit": { "status": "Paid", "months": 3 },
+    "latestInvoice": { "number": "DEMO-INV-2026-11-001", "status": "Settled" },
+    "fireSafetyValidUntil": "2027-11-30"
+  },
+  "tenant-f09": {
+    "contractNumber": "DMK-2026-002",
+    "deposit": { "status": "Paid", "months": 3 },
+    "latestInvoice": { "number": "DEMO-INV-2026-11-002", "status": "Settled" },
+    "fireSafetyValidUntil": "2027-06-30"
+  },
+  "tenant-b11": {
+    "contractNumber": "DMK-2026-004",
+    "deposit": { "status": "Paid", "months": 2 },
+    "latestInvoice": { "number": "DEMO-INV-2026-12-004", "status": "Open" },
+    "fireSafetyValidUntil": "2026-12-31"
+  }
+}

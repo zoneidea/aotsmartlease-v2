@@ -1,0 +1,25 @@
+{
+  "location": { "building": "Terminal 2", "floor": "Floor 1" },
+  "rectangleCode": "A-101",
+  "polygonCode": "B-102",
+  "actor": "Demo Admin",
+  "mergeReason": "Combine the adjoining kiosk and display footprint.",
+  "restoreReason": "Reinstate the original kiosk and display boundaries.",
+  "resplitReason": "Create two new footprints for the next leasing cycle.",
+  "newPieces": [
+    [{ "x": 0, "y": 0 }, { "x": 60, "y": 0 }, { "x": 120, "y": 30 }, { "x": 0, "y": 30 }],
+    [{ "x": 0, "y": 30 }, { "x": 120, "y": 30 }, { "x": 60, "y": 60 }, { "x": 0, "y": 60 }]
+  ],
+  "contracts": [
+    {
+      "id": "sample-kiosk-lease", "spaceCode": "A-101", "contractNumber": "DEMO-LEASE-A101",
+      "tenantName": "Sample kiosk operator", "status": "Expired",
+      "startDate": "2024-01-01", "endDate": "2025-12-31", "monthlyRentThb": 12000
+    },
+    {
+      "id": "sample-display-lease", "spaceCode": "B-102", "contractNumber": "DEMO-LEASE-B102",
+      "tenantName": "Sample display operator", "status": "Expired",
+      "startDate": "2024-06-01", "endDate": "2025-12-31", "monthlyRentThb": 8500
+    }
+  ]
+}

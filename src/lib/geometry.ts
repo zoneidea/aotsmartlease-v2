@@ -1,0 +1,6 @@
+import type { Block, Point } from "@/types/editor";
+export const GRID = 20;
+export const snapValue = (n: number, enabled: boolean, grid = GRID) => enabled ? Math.round(n / grid) * grid : Math.round(n);
+export function localPoints(block: Block): Point[] { return block.geometry.points.length ? block.geometry.points : [{x:0,y:0},{x:block.geometry.width,y:0},{x:block.geometry.width,y:block.geometry.height},{x:0,y:block.geometry.height}]; }
+export function hexShade(hex:string, delta:number){const h=hex.replace("#","");if(!/^[0-9a-f]{6}$/i.test(h))return hex;const v=[0,2,4].map(i=>Math.max(0,Math.min(255,parseInt(h.slice(i,i+2),16)+delta)));return `#${v.map(n=>n.toString(16).padStart(2,"0")).join("")}`;}
+export function pathData(points:Point[], close=true){if(!points.length)return "";let d=`M ${points[0].x} ${points[0].y}`; for(let i=1;i<points.length;i++){const prev=points[i-1],p=points[i]; d+=prev.outX!==undefined||p.inX!==undefined?` C ${prev.outX??prev.x} ${prev.outY??prev.y} ${p.inX??p.x} ${p.inY??p.y} ${p.x} ${p.y}`:` L ${p.x} ${p.y}`;} if(close){const prev=points.at(-1)!,p=points[0];d+=prev.outX!==undefined||p.inX!==undefined?` C ${prev.outX??prev.x} ${prev.outY??prev.y} ${p.inX??p.x} ${p.inY??p.y} ${p.x} ${p.y} Z`:` Z`;}return d;}
